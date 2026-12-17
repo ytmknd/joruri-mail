@@ -80,9 +80,8 @@ RUN git clone --depth 1 https://github.com/rbenv/rbenv.git "${RBENV_ROOT}" && \
 
 WORKDIR /var/share/jorurimail
 
-COPY Gemfile Gemfile.phase5.lock ./
-RUN cp Gemfile.phase5.lock Gemfile.lock && \
-    bundle _${BUNDLER_VERSION}_ install --path vendor/bundle && \
+COPY Gemfile Gemfile.lock ./
+RUN bundle _${BUNDLER_VERSION}_ install --path vendor/bundle && \
     chown -R joruri:joruri /var/share/jorurimail
 
 COPY docker/ubuntu18-ruby25/entrypoint.sh /usr/local/bin/joruri-entrypoint

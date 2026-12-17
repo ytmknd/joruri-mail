@@ -68,7 +68,6 @@ services:
         condition: service_started
     volumes:
       - .:/var/share/jorurimail:cached
-      - ./Gemfile.phase5.lock:/var/share/jorurimail/Gemfile.lock
       - bundle_ubuntu26_ruby4:/var/share/jorurimail/vendor/bundle
       - bundle_config_ubuntu26_ruby4:/var/share/jorurimail/.bundle
       - log_ubuntu26_ruby4:/var/share/jorurimail/log
@@ -137,7 +136,6 @@ services:
         condition: service_started
     volumes:
       - .:/var/share/jorurimail:cached
-      - ./Gemfile.phase5.lock:/var/share/jorurimail/Gemfile.lock
       - bundle_ubuntu26_ruby4:/var/share/jorurimail/vendor/bundle
       - bundle_config_ubuntu26_ruby4:/var/share/jorurimail/.bundle
       - log_ubuntu26_ruby4:/var/share/jorurimail/log
@@ -184,7 +182,6 @@ services:
         condition: service_started
     volumes:
       - .:/var/share/jorurimail:cached
-      - ./Gemfile.phase5.lock:/var/share/jorurimail/Gemfile.lock
       - bundle_ubuntu26_ruby4:/var/share/jorurimail/vendor/bundle
       - bundle_config_ubuntu26_ruby4:/var/share/jorurimail/.bundle
       - log_ubuntu26_ruby4:/var/share/jorurimail/log
@@ -238,7 +235,6 @@ services:
         condition: service_started
     volumes:
       - .:/var/share/jorurimail:cached
-      - ./Gemfile.phase5.lock:/var/share/jorurimail/Gemfile.lock
       - bundle_almalinux9_ruby4:/var/share/jorurimail/vendor/bundle
       - bundle_config_almalinux9_ruby4:/var/share/jorurimail/.bundle
       - log_almalinux9_ruby4:/var/share/jorurimail/log
@@ -300,7 +296,6 @@ services:
         condition: service_started
     volumes:
       - .:/var/share/jorurimail:cached
-      - ./Gemfile.phase5.lock:/var/share/jorurimail/Gemfile.lock
       - bundle_almalinux9_ruby4:/var/share/jorurimail/vendor/bundle
       - bundle_config_almalinux9_ruby4:/var/share/jorurimail/.bundle
       - log_almalinux9_ruby4:/var/share/jorurimail/log
@@ -349,7 +344,6 @@ services:
         condition: service_started
     volumes:
       - .:/var/share/jorurimail:cached
-      - ./Gemfile.phase5.lock:/var/share/jorurimail/Gemfile.lock
       - bundle_almalinux9_ruby4:/var/share/jorurimail/vendor/bundle
       - bundle_config_almalinux9_ruby4:/var/share/jorurimail/.bundle
       - log_almalinux9_ruby4:/var/share/jorurimail/log
