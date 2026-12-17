@@ -2,18 +2,14 @@ source 'https://rubygems.org'
 
 
 # Bundle edge Rails instead: gem 'rails', github: 'rails/rails'
-if RUBY_VERSION >= '3.2'
-  gem 'rails', '~> 8.1.0'
-else
-  gem 'rails', '~> 7.2.0'
-end
-gem 'concurrent-ruby', '1.3.4'
+gem 'rails', '~> 8.1.0'
+gem 'concurrent-ruby', '~> 1.3', '>= 1.3.7'
 gem 'minitest', '5.26.1'
 gem 'securerandom', '0.3.2'
 # Use mysql as the database for Active Record
 gem 'mysql2', '~> 0.5.7'
 # Use Puma as the app server
-gem 'puma', '~> 6.4'
+gem 'puma', '~> 7.2', '>= 7.2.3'
 # Use SCSS for stylesheets
 gem 'sass-rails', '~> 6.0'
 gem 'ffi', '~> 1.17'
@@ -47,16 +43,12 @@ gem 'jpmobile', '~> 5.1.0'
 gem 'scanf', '~> 1.0.0'
 gem 'nkf', '~> 0.2.0'
 gem 'rmagick', '~> 6.3'
-if RUBY_VERSION >= '3.2'
-  gem 'nokogiri', '~> 1.19', '>= 1.19.3'
-else
-  gem 'nokogiri', '~> 1.18', '>= 1.18.10'
-end
-gem 'premailer', '~> 1.27.0'
-gem 'sanitize', '~> 6.1'
+gem 'nokogiri', '~> 1.19', '>= 1.19.3'
+gem 'premailer', '~> 1.27'
+gem 'sanitize', '~> 7.0', '>= 7.0.2'
 gem 'rails-html-sanitizer', '~> 1.6'
 gem 'loofah', '~> 2.21'
-gem 'rubyzip', '~> 2.3', require: 'zip'
+gem 'rubyzip', '~> 3.4', require: 'zip'
 gem 'mime-types', '~> 3.5'
 gem 'rexml', '~> 3.2'
 gem 'shared-mime-info', '~> 0.2.5'
@@ -72,11 +64,7 @@ gem 'rails_autolink', '~> 1.1.6'
 gem 'whenever', '~> 0.9.7', require: false
 
 group :development, :test do
-  if RUBY_VERSION >= '3.2'
-    gem 'brakeman', '~> 8.0', require: false
-  else
-    gem 'brakeman', '>= 6.2', '< 8', require: false
-  end
+  gem 'brakeman', '~> 8.0', require: false
   gem 'bundler-audit', require: false
 end
 

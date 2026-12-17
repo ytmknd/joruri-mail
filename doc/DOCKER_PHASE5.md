@@ -23,8 +23,9 @@ Key milestones:
 - The app runs Rails 8.1.x, `config.load_defaults 8.1`.
 - The direct Rails endpoint is `http://localhost:3008/`.
 - The Phase 5 Nginx proxy endpoint is `http://localhost:3009/`.
-- Phase 5 mounts `Gemfile.phase5.lock` as `Gemfile.lock` so Ruby 4.0 can use
-  gems that no longer support the Phase 4 Ruby 3.1 runtime.
+- Phase 5 uses the root `Gemfile.lock` (Rails 8.1 / Ruby 4.0) directly.
+  The former `Gemfile.phase5.lock` was merged into it; older phase images
+  (Ruby < 3.2) can no longer resolve this lockfile.
 - Separate bundle, log, asset, tmp, and upload volumes (`*_ubuntu26_ruby4`)
   isolate Phase 5 from earlier phases.
 - Ubuntu 26.04 already includes a UID/GID 1000 user/group in the base image;
