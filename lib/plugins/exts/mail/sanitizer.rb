@@ -15,7 +15,7 @@ module Mail
         charset = CharlockHolmes::EncodingDetector.detect(filename)[:encoding].downcase
 
         if filename !~ /\=\?(.+)?\?[BQ]\?(.*)\?\=/im && !charset.in?(['iso-8859-1', 'us-ascii', 'ascii-8bit'])
-          encoded, encoding = RubyVer.b_value_encode(filename.force_encoding(charset))
+          encoded, encoding = Mail::Utilities.b_value_encode(filename.force_encoding(charset))
           encoded = encoded.gsub(/[\r\n]/, '')
           %Q|#{param}="=?#{charset.upcase}?B?#{encoded}?="#{delim}|
         else

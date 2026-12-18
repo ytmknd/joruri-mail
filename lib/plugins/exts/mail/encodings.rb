@@ -41,7 +41,7 @@ module Mail
     end
 
     def Encodings.decode_charset_from_bytes(bytes, charset)
-      Mail::Ruby19.transcode_charset(bytes, charset, 'utf-8')
+      Mail::Utilities.transcode_charset(bytes, charset, 'utf-8')
     rescue Encoding::UndefinedConversionError, ArgumentError, Encoding::ConverterNotFoundError
       warn "Encoding conversion failed #{$!}"
       bytes.dup.force_encoding(Encoding::UTF_8).encode(Encoding::UTF_8, undef: :replace, invalid: :replace)

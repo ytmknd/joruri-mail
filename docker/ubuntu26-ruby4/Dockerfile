@@ -81,6 +81,7 @@ RUN git clone --depth 1 https://github.com/rbenv/rbenv.git "${RBENV_ROOT}" && \
 WORKDIR /var/share/jorurimail
 
 COPY Gemfile Gemfile.lock ./
+COPY vendor/gems ./vendor/gems
 RUN bundle _${BUNDLER_VERSION}_ install --path vendor/bundle && \
     chown -R joruri:joruri /var/share/jorurimail
 
