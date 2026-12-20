@@ -42,6 +42,8 @@ gem 'will_paginate', '~> 4.0'
 gem 'jpmobile', '~> 5.1.0'
 gem 'scanf', '~> 1.0.0'
 gem 'nkf', '~> 0.2.0'
+# Ruby 3.4 以降は csv が標準で入らないため明示する (app/controllers の require 'csv' 用)
+gem 'csv', '~> 3.3'
 gem 'rmagick', '~> 6.3'
 gem 'nokogiri', '~> 1.19', '>= 1.19.3'
 gem 'premailer', '~> 1.27'
